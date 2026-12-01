@@ -4,6 +4,8 @@ A season-long NHL prediction game for friends, ran locally. Players rank every d
 call over/under on each team's points line, and pick the season's award winners. A live
 dashboard scores everyone as the season unfolds.
 
+![NHL Pick'em dashboard in dark mode](docs/screenshots/dashboard-dark.png)
+
 ## Scoring
 
 | Pick | Points |
@@ -48,6 +50,9 @@ Most admin tasks live on the in-app Admin page; these commands do the same from 
 
 Award formula weights live in `config/award-weights.properties`; restart after changing them.
 
+### Admin Award Picking Screen
+![NHL Pick'em admin award picker](docs/screenshots/admin-award-picker.png)
+
 ## Starting a new season
 
 1. In `application.properties`: set `pickem.current-season` (e.g. `20272028`) and
@@ -77,3 +82,7 @@ Everything players enter lives in `data/pickem.db` (SQLite), which is never comm
     - `api.ts`: types and calls
     - `picks/`: the pick wizard
     - `dashboard/`: scores, leaderboard and standings
+
+## End of Season Summary Screen
+
+![NHL Pick'em season summary](docs/screenshots/season-summary.png)
